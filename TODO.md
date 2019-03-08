@@ -10,3 +10,10 @@ Crew's Quarters
 Research Terminals
 Armory
 Medical
+
+Possible Items: 
+Key to Captain's Cabin or the Bridge (Whichever place we make endgame--the final destination)
+Crowbar/Shovel/Something to clear the barricade blocking the way to one of the rooms 
+
+Possible Easter Eggs:
+Tea set?
